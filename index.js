@@ -5,10 +5,10 @@ const app = express();
 app.use(express.json());
 
 const supabase = createClient(
-  process.env.https://ynocyuehqposnumaobfs.supabase.co,
-  process.env.sb_publishable_E1QsBCM7kdMhz-xvlWh9Hw_Bla7bOYo
+  process.env.SUPABASE_URL,
+  process.env.SUPABASE_KEY
 );
-
+  
 // TEST ROUTE
 app.get("/", (req, res) => {
   res.send("API hidup");
